@@ -1,63 +1,48 @@
-<br clear="both">
+<!-- Баннер заголовок -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:6DB3F2&height=200&section=header&text=Hi everyone! Vladislav here 👋&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend Developer, from Russia 🇷🇺&descAlignY=58&descSize=22" alt="banner" />
+</p>
 
-
-<div align="center">
-  <img src="./lego-hacking-hacker.gif" alt="Lego hacker" width="400">
-</div>
-
-
-###
-
-<h1 align="center">Привет👋 Меня зовут Владислав!</h1>
-
-###
-
-<h3 align="left">👩‍💻    Обо мне</h3>
-
-###
-
-<p align="left">Я начинающий backend‑разработчик. Мой путь в IT начался с робототехники на базе микроконтроллеров Arduino и Raspberry Pi. Это переросло в мою первую работу — преподавателем по робототехнике и программированию.
-
-После двух лет работы преподавателем я решил углубиться в программирование. Прошёл интенсив в «Школе 21» от Сбера и успешно перешёл на этап основного обучения, где пробовал себя во многих направлениях и языках програмирования: 
-- C/С++;
-- Python;
-- Data Science
-- Golang;
-
-Но больше всего меня зацепила backend‑разработка на языке Golang! Сейчас я совершенствую знания по Golang, реализую свои идеи и работаю над проектами!
-
-Сделать список своих проектов.
-
-###
-
-<h3 align="left">🛠    Технологии:</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" height="40" alt="golang logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original-wordmark.svg" height="40" alt="postgresql logo"  />
-</div>
-
-###
-
-<h3 align="left">📞    Связь со мной</h3>
-
-###
-
-<div>
-  
-  <a href="https://t.me/vberdnikoff" target="blank">
-    <img src="https://img.icons8.ru/?size=96&id=jZ1z64hEYYLW&format=png" height=40 alt="telegram logo"/>
-  </a>
-  <a href="https://vk.com/vberdnikoff" target="blank">
-    <img src="https://img.icons8.ru/?size=96&id=ggovGWI16G39&format=png" height=40 alt="vk logo"/>
-  </a>
-
-</div>
-
-###
-
+<!-- Две колонки с отступом-разделителем -->
+<table align="center">
+  <tr>
+    <td width="360" valign="top">
+      <div style="padding: 16px; min-height: 260px;">
+        <h3>👨‍💻 Коротко обо мне</h3>
+        <p>
+          Пишу API и сервисы,
+          работаю с базами данных, слежу за чистой архитектурой
+          и качеством кода. Постоянно учусь новому и делюсь
+          своими проектами здесь, на GitHub.
+        </p>
+        <ul>
+          <li>🔭 Сейчас работаю над: <b>Reward</b></li>
+          <li>🌱 Изучаю: <b>PostgreSQL, Docker</b></li>
+          <li>💬 Спроси меня о: <b>Golang, Arduino</b></li>
+          <li>⚡ Факт обо мне: <b>Пробежал марафон</b></li>
+        </ul>
+      </div>
+    </td>
+    <td width="150"></td>
+    <td width="280" valign="top">
+      <div style="padding: 16px; min-height: 260px;">
+        <h3>📫 Как со мной связаться</h3>
+        <p>
+          <a href="https://t.me/USERNAME">
+            <img src="https://img.icons8.ru/doodle/48/telegram.png" width="48" height="48" alt="Telegram" />
+          </a>
+        </p>
+        <p>
+          <a href="mailto:vlad.berdnikov.97@mail.ru">
+            <img src="https://img.icons8.ru/doodle/48/new-post.png" width="48" height="48" alt="Email" />
+          </a>
+        </p>
+        <p>
+          <a href="https://vk.ru/vberdnikoff">
+            <img src="https://img.icons8.ru/doodle/48/vk-messenger.png" width="48" height="48" alt="VK" />
+          </a>
+        </p>
+      </div>
+    </td>
+  </tr>
+</table>
