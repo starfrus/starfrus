@@ -1,6 +1,6 @@
 <!-- 1. Баннер -->
 <p align="center">
-  <img src="banner.gif" alt="banner" width="80%" />
+  <img src="banner.svg" alt="banner" width="100%" />
 </p>
 
 ---

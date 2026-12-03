@@ -1,27 +1,50 @@
-<svg width="1000" height="200" viewBox="0 0 1000 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+<svg width="800" height="200" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200">
   <defs>
-    <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2F81F7"/>
-      <stop offset="100%" stop-color="#6DB3F2"/>
+    <!-- Диагональный градиент «Graphite»: серый → тёмный графит → тёмно-бирюзовый -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64748b">
+        <animate attributeName="stop-color"
+                 values="#64748b;#7c8fa6;#64748b"
+                 dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="55%" stop-color="#334155">
+        <animate attributeName="stop-color"
+                 values="#334155;#3e4f6b;#334155"
+                 dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#0e7490">
+        <animate attributeName="stop-color"
+                 values="#0e7490;#1389a8;#0e7490"
+                 dur="6s" repeatCount="indefinite"/>
+      </stop>
     </linearGradient>
   </defs>
 
-  <rect x="0" y="0" width="1000" height="200" fill="url(#bannerGrad)"/>
+  <style>
+    .text {
+      font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+      white-space: pre;
+      text-anchor: middle;
+      fill: #f1f5f9;          /* почти белый, чуть холодный */
+    }
+    .line1 { font-size: 32px; font-weight: 600; }
+    .line2 { font-size: 20px; font-weight: 400; }
+    .highlight {
+      fill: #67e8f9;          /* яркая бирюза — единственное цветное пятно */
+      font-weight: 700;
+    }
+  </style>
 
-  <g>
-    <path fill="#ffffff" fill-opacity="0.18">
-      <animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0,150 C150,120 250,180 400,150 C550,120 650,180 800,150 C900,130 950,160 1000,150 L1000,200 L0,200 Z; M0,150 C150,180 250,120 400,150 C550,180 650,120 800,150 C900,170 950,140 1000,150 L1000,200 L0,200 Z; M0,150 C150,120 250,180 400,150 C550,120 650,180 800,150 C900,130 950,160 1000,150 L1000,200 L0,200 Z" />
-    </path>
-    <path fill="#ffffff" fill-opacity="0.12">
-      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0,165 C150,140 300,190 450,165 C600,140 750,190 900,165 C950,155 980,170 1000,165 L1000,200 L0,200 Z; M0,165 C150,190 300,140 450,165 C600,190 750,140 900,165 C950,175 980,160 1000,165 L1000,200 L0,200 Z; M0,165 C150,140 300,190 450,165 C600,140 750,190 900,165 C950,155 980,170 1000,165 L1000,200 L0,200 Z" />
-    </path>
-  </g>
+  <!-- Фон с градиентом -->
+  <rect width="100%" height="100%" rx="40" ry="40" fill="url(#bgGrad)"/>
 
-  <text x="500" y="85" text-anchor="middle" fill="#ffffff" font-size="46" font-family="Arial, Helvetica, sans-serif" font-weight="bold">
-    Hi everyone! Vladislav here 👋
+  <!-- Строка 1: Hi everyone! [Vladislav] here -->
+  <text x="400" y="80" class="text line1">
+    Hi everyone! [<tspan class="highlight">Vladislav<animate attributeName="fill" values="#67e8f9;#ffffff;#67e8f9" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.6;1" dur="2s" repeatCount="indefinite"/></tspan>] here
   </text>
 
-  <text x="500" y="125" text-anchor="middle" fill="#ffffff" font-size="20" font-family="Arial, Helvetica, sans-serif" opacity="0.95">
-    Backend Developer, from Russia 🇷🇺
+  <!-- Строка 2: Backend Developer{стажёр}, from Russia 🇷🇺 -->
+  <text x="400" y="130" class="text line2">
+    Backend Developer{<tspan class="highlight">стажёр<animate attributeName="fill" values="#67e8f9;#ffffff;#67e8f9" dur="2s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.6;1" dur="2s" begin="1s" repeatCount="indefinite"/></tspan>}, from Russia 🇷🇺
   </text>
 </svg>
