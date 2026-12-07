@@ -14,7 +14,7 @@
  Реализую свои идеи и делюсь проектами здесь, на GitHub.
 </p>
 <ul>
-  <li>🔭 Сейчас работаю над: <b>Проектом <a href="https://github.com/starfrus/golang-webapp-reward">golang-webapp-reward</a></b></li>
+  <li>🔭 Сейчас работаю над: <b>Проектом <a href="https://github.com/starfrus/krok-webapp">krok-webapp</a></b></li>
   <li>🌱 Изучаю: <b>gRPC</b></li>
   <li>💬 Спроси меня о: <b>Golang, Arduino</b></li>
   <li>⚡ Факт обо мне: <b>После прочтения книги я вклеиваю стикер в её конец</b></li>
